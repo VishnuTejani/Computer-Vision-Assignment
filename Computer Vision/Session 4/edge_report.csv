@@ -1,0 +1,4 @@
+photo,low,high,edge_density_percent
+plain_wall.jpg,100,200,0.000000
+desk.jpg,100,200,3.685135
+crowded_shelf.jpg,100,200,7.127813
